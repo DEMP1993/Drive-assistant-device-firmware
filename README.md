@@ -57,6 +57,11 @@ That's the whole parts list — display, processor and touch are one board,
 nothing to wire up. A case is optional (3D-printable designs are planned,
 see roadmap).
 
+**Known limitation:** the battery level is not shown on this board. Its
+charger chip (IP5306) is the variant without an I²C connection, so the
+firmware cannot read the level; the status screen shows "Battery n/a (USB)".
+A battery indicator is planned for our own next board.
+
 ## Build it: flash the firmware
 
 You only do this once, using the free Arduino IDE (an illustrated version of
